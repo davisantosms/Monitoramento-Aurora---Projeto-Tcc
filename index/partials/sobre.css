@@ -1,0 +1,117 @@
+.section2 {
+    padding: 80px 20px;
+  background: linear-gradient(
+    to bottom,
+    #120122 0%,   /* Início: Cor final da Section 1 */
+    #1a0130 50%,  
+    #250245 100%  /* Fim da Section 2, início da Section 3 */
+  );
+    height: 100vh;
+  width: 100vw;
+}
+
+.sobre {
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+.sobre h1 {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: #e0e0e0;
+    margin: 0;
+}
+
+.sobre h1 span {
+    color: #935CC4;
+    position: relative;
+}
+
+.sobre h1 span::after {
+    content: '';
+    position: absolute;
+    bottom: -8px;
+    left: 0;
+    width: 100%;
+    height: 3px;
+    background: linear-gradient(90deg, #666, #888);
+    border-radius: 2px;
+}
+
+.geral {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 30px;
+    max-width: 1200px;
+    margin: 0 auto;
+}
+
+
+[class^="bloco"] {
+    position: relative;
+    background: linear-gradient(135deg, #2d2d2d, #1f1f1f);
+    border-radius: 16px;
+    padding: 40px 30px;
+    border: 1px solid rgba(255, 255, 255, 0.05);
+    transition: all 0.4s ease;
+    cursor: pointer;
+    overflow: hidden;
+    z-index: 1000;
+}
+
+[class^="bloco"]::before {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 4px;
+    height: 100%;
+    background: linear-gradient(180deg, #935CC4, #820ee8);
+    transition: all 0.4s ease;
+}
+
+[class^="bloco"]:hover {
+    transform: translateY(-8px);
+    background: linear-gradient(135deg, #3a2a4a, #2a1a3a);
+    border-color: rgba(138, 43, 226, 0.3);
+    box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4), 0 8px 20px rgba(138, 43, 226, 0.2);
+}
+
+[class^="bloco"]:hover::before {
+    width: 8px;
+    background: linear-gradient(180deg, #8a2be2, #9932cc);
+}
+
+/* Elementos Internos */
+[class^="bloco"] i {
+    font-size: 2.5rem;
+    color: #fff;
+    margin-bottom: 20px;
+    display: block;
+    transition: color 0.3s ease;
+}
+
+[class^="bloco"] h1 {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #C2AAE3;
+    margin: 0 0 15px 0;
+    transition: color 0.3s ease;
+}
+
+[class^="bloco"] p {
+    color: #fff;
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin: 0;
+    transition: color 0.3s ease;
+}
+
+[class^="bloco"]:hover i,
+[class^="bloco"]:hover h1 {
+    color: #ffffff;
+}
+
+[class^="bloco"]:hover p {
+    color: #d0d0d0;
+}

@@ -1,0 +1,142 @@
+/* ------------------------------------------- */
+/* SECTION 2 - ÁREA DO PROFESSOR               */
+/* ------------------------------------------- */
+
+.section2 {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 80px 0;
+}
+
+/* TITULO E TEXTO PRINCIPAL */
+.section2 .aluno {
+  text-align: center;
+  margin-bottom: 50px;
+}
+
+.section2 .aluno h1 {
+  font-size: 45px;
+  color: #f3f3f3;
+  font-weight: 700;
+}
+
+.section2 .aluno h1 span {
+  color: #78358d;
+}
+
+.section2 .aluno p {
+  color: #555;
+  font-size: 17px;
+  margin-top: 10px;
+  line-height: 1.5;
+}
+
+/* ------------------------------------------- */
+/* BLOCO CONJUNTO - LINHA 1 E LINHA 2          */
+/* ------------------------------------------- */
+
+.all1, .all2 {
+  display: flex;
+  justify-content: center;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 30px;
+  margin-bottom: 50px;
+}
+
+/* BLOCO INDIVIDUAL */
+.b1, .b2, .b3,
+.b4, .b5, .b6 {
+  background: #fff;
+  width: 300px;
+  border-radius: 25px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.08);
+  padding: 35px 25px;
+  text-align: center;
+  transition: all 0.4s ease;
+  animation: floatBlock 4s ease-in-out infinite;
+}
+
+/* ANIMAÇÃO SUAVE NOS BLOCOS (flutuação leve) */
+@keyframes floatBlock {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(-10px); }
+}
+
+/* EFEITO HOVER LEVE */
+.b1:hover, .b2:hover, .b3:hover,
+.b4:hover, .b5:hover, .b6:hover {
+  transform: translateY(-12px) scale(1.02);
+  box-shadow: 0 8px 20px rgba(0,0,0,0.15);
+}
+
+/* ÍCONES DOS BLOCOS */
+.b1 i, .b2 i, .b3 i,
+.b4 i, .b5 i, .b6 i {
+  font-size: 60px;
+  color: #007bff;
+  margin-bottom: 15px;
+  animation: glowIcon 2.5s ease-in-out infinite;
+}
+
+/* ANIMAÇÃO SUAVE DE BRILHO E PULSO NOS ÍCONES */
+@keyframes glowIcon {
+  0%, 100% {
+    filter: brightness(1);
+    transform: scale(1);
+  }
+  50% {
+    filter: brightness(1.4);
+    transform: scale(1.08);
+  }
+}
+
+/* TÍTULO DE CADA BLOCO */
+.b1 h1, .b2 h1, .b3 h1,
+.b4 h1, .b5 h1, .b6 h1 {
+  font-size: 22px;
+  color: #111;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+/* TEXTO DOS BLOCOS */
+.b1 p, .b2 p, .b3 p,
+.b4 p, .b5 p, .b6 p {
+  color: #666;
+  font-size: 15px;
+  line-height: 1.5;
+  margin-bottom: 20px;
+}
+
+/* BOTÕES */
+.botao input {
+  background: #007bff;
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.botao input:hover {
+  background: #0056b3;
+}
+
+/* RESPONSIVIDADE */
+@media (max-width: 768px) {
+  .b1, .b2, .b3,
+  .b4, .b5, .b6 {
+    width: 90%;
+  }
+
+  .section2 .aluno h1 {
+    font-size: 32px;
+  }
+}

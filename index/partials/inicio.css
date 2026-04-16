@@ -1,0 +1,210 @@
+.general{
+    padding: 20px;
+    width: 100%;
+    top: 0 ;
+} /* cor da antiga linha, tirei*/
+
+.links{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+} /*Espacei os 2 Elementos com beetween e os centralizei*/
+
+.menu a , .menu2 a{
+    color: rgb(255, 255, 255);
+    text-decoration: none;
+    font-family: var(--fm);
+    position: relative;
+    padding-bottom: 5px;
+} /*Cor na fonte, Font e Removi o sublinhado*/
+
+.menu a::after{
+  content: "";
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 0%;
+  height: 2px;
+  background-color: var(--cor-roxa);
+  transition: width 0.3s ease-in-out;
+} /*Animação suave da linha abaixo dos links*/
+
+.menu a:hover::after{
+  width: 100%;
+} /*Linha aparece quando passa o mouse*/
+
+.menu{
+    display: flex;
+    margin:0px 300px;
+    gap: 40px;
+} /*A nav Nao conseguia centralizar com o justify entao centralizei usando margin*/
+
+.menu2{
+    display: flex;
+    gap: 40px;
+    margin-right: 150px; 
+} /* Mesma coisa da de cima, joguei o menu2 pro lado pq deu toque rs*/
+
+.login{
+    padding: 10px 20px;
+    background-color: var(--cor-aescuro);
+    border: 0px solid var(--cor-borda);
+    border-radius: 7px;
+    box-shadow: 0 0 10px var(--cor-aescuro);
+    cursor: pointer;
+} 
+
+.login a{
+    color: var(--cor-borda);
+    
+} /* Só pra mudar a cor pq a cor background é escura*/
+
+.cadastro{
+    padding: 10px 20px;
+    background-color: transparent;
+    border: 1px solid var(--cor-branca);
+    border-radius: 4px;
+    cursor: pointer;
+}/*Deixei background transparente e botei borda*/
+
+/* Estilo do botão */
+.theme button {
+  background: transparent;
+  border-radius: 5px;
+  padding: 8px 12px;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgb(255, 255, 255);
+}
+
+.theme i {
+  font-size: 18px;
+  color: var(--cor-branca);
+}
+
+/* Começa a section 1 abaixo da nav */
+.section {
+  background: linear-gradient(
+    to bottom,
+    #000000 0%,   
+    #05000a 25%,  
+    #120122 100%  /* Fim da Section 1, início da Section 2 */
+  );
+  height: 100vh;
+  width: 100vw;
+  top: 20;
+  color: white;
+}
+
+
+path{
+  fill: #120122;
+}
+
+/* Tirei o scroll */
+ body {
+  overflow-x: hidden;
+}
+
+/* O resto do texto principal, a fonte delas é diferente  */
+.container{
+  display: flex;
+  padding-left: 300px;
+  padding-top: 100px;
+  text-align: justify;
+  font-size: 30px;
+  font-family: 'Roboto', sans-serif;
+}
+
+#trade {
+  transition: opacity 1s ease-in-out; 
+  opacity: 1;
+  margin-left: 3px;
+}
+
+@keyframes MarcadorAnimado{
+    50%{
+        border-right: transparent;
+    }
+}
+
+@keyframes animaTexto{
+    0%{
+        width: 0;
+    }
+}
+
+/* coloquei gradiente no MONITORAMENTO q ta no span */
+.container span {
+  font-family: var(--fm-alt), cursive;
+  background: linear-gradient(to bottom,
+    #f700ff 0%,    
+    #d900e0 25%,   
+    #d800e09d 50%, 
+    #d800e062 75%, 
+    #f700ff2a 100% 
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text; /* fallback */
+  color: transparent;     /* fallback */
+}
+
+/* coloquei os mini textos debaixo do Principal */
+.container2{
+  display: flex;
+  padding-left: 300px;
+  text-align: justify;
+  padding-top: 20px;
+  letter-spacing: 0px;
+  font-size: 14px;
+  font-family: var(--fm);
+}
+
+/* coloquei eles abaixo do mini texto e dei gap */
+.btns{
+  display: flex;
+  padding-left: 300px;
+  padding-top: 20px;
+  gap: 20px;
+}
+
+/*  colocar o tamanho q eu queria */
+ .btn2{
+padding: 15px 70px; 
+border-radius: 10px;
+cursor: pointer;
+}
+
+/* gradiente cor e tirei borda  */
+.btn2{
+  border: none;
+  background: linear-gradient(
+    180deg,
+    #2a0045 0%,   
+    #52007a 50%,  
+    #7a00b0 100%  
+  );
+  transition: all 0.3s ease;
+  color: rgba(255, 255, 255, 0.747);
+}
+
+ .btn2:hover {
+  transform: scale(1.05);
+}
+
+path{
+  fill: #1f003d;
+  transform: translate(100 100) scale(0.7);
+}
+
+.blob {
+  width: 700px;   
+  position: absolute; 
+  top: 100px;       
+  left: 1000px;     
+  z-index: 1000;
+}

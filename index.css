@@ -1,0 +1,25 @@
+@import '../pages/index/partials/contato.css';
+@import '../pages/index/partials/dark-mode.css';
+@import '../pages/index/partials/dashboard.css';
+@import '../pages/index/partials/faq.css';
+@import '../pages/index/partials/footer.css';
+@import '../pages/index/partials/globais.css';
+@import '../pages/index/partials/inicio.css';
+@import '../pages/index/partials/section-cad.css';
+@import '../pages/index/partials/section-log.css';
+@import '../pages/index/partials/sobre.css';
+@import '../pages/index/partials/areas.css'; /* As duas areas tanto a interface tanto a section 2 e 3 sao muito parecidas, optei por manter no mesmo, mesmo que isso seja algo que dificulte a manutençao futura*/
+@import'../pages/index/partials/responsividade.css';
+@import'../pages/index/partials/enem.css';
+
+
+
+
+
+
+
+
+@import '../global/global.css';
+
+
+

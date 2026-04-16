@@ -1,0 +1,36 @@
+body.dark-mode .container2{
+  color: black;
+}
+body.dark-mode h1{
+  box-shadow: 0 3 6px black;
+}
+
+body.dark-mode .section {
+  background: linear-gradient(180deg, #CBAFFF 0%, #B18AFF 100%);
+}
+
+/* A transição começa a ficar mais visível */
+body.dark-mode .section2 {
+  background: linear-gradient(180deg, #B18AFF 0%, #9764FF 100%);
+}
+
+/* O roxo se torna mais presente */
+body.dark-mode .section-faq {
+  background: linear-gradient(180deg, #9764FF 0%, #7C3EFF 100%);
+}
+
+/* O tom médio do gradiente, claramente roxo */
+body.dark-mode .section4 {
+  background: linear-gradient(180deg, #7c3eff 0%, #7c40fd 100%);
+}
+
+/* Entrando nos tons mais escuros e saturados */
+body.dark-mode .section5 {
+  background: linear-gradient(180deg, #7c40fd 0%, #7b3dff 100%);
+}
+
+/* Finaliza com um roxo forte e profundo, mas ainda vibrante */
+body.dark-mode .site-footer {
+  background: linear-gradient(180deg, #7b3dff 0%, #7b3dff 100%);
+  color: #F7F5FF; /* Texto claro para contraste */
+}

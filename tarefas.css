@@ -1,0 +1,103 @@
+ body {
+      font-family: "Segoe UI", Arial, sans-serif;
+      background-color: #f5f7fa;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      padding: 40px;
+    }
+
+    h1 {
+      color: #333;
+      margin-bottom: 10px;
+    }
+
+    h1 span{
+    color: #560088;
+    }
+    .user-info {
+      color: #555;
+      margin-bottom: 25px;
+    }
+
+    form {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 30px;
+    }
+
+    input[type="text"] {
+      padding: 10px;
+      width: 260px;
+      border: 1px solid #ccc;
+      border-radius: 8px;
+    }
+
+    button {
+      padding: 10px 15px;
+      border: none;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .add {
+      background-color: #007bff;
+      color: white;
+    }
+    .add:hover {
+      background-color: #0056b3;
+    }
+
+    ul {
+      list-style: none;
+      padding: 0;
+      width: 350px;
+    }
+
+    li {
+      background: white;
+      margin-bottom: 8px;
+      padding: 12px;
+      border-radius: 8px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+    }
+
+    li.concluida {
+      text-decoration: line-through;
+      opacity: 0.6;
+    }
+
+    a {
+      text-decoration: none;
+      margin-left: 8px;
+      font-weight: bold;
+    }
+
+    a.concluir { color: green; }
+    a.voltar { color: orange; }
+    a.remover { color: red; }
+
+    h2 {
+      margin-top: 35px;
+      color: #444;
+    }
+
+    .logout {
+      margin-top: 30px;
+      color: #333;
+    }
+    .logout a {
+      color: #007bff;
+      text-decoration: none;
+    }
+    .logout a:hover {
+      text-decoration: underline;
+    }
+
+    .user-info b{
+      color: rgb(255, 0, 0);
+    }

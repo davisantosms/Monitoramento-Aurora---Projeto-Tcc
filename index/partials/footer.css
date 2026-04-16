@@ -1,0 +1,80 @@
+
+body, html {
+    margin: 0;
+    padding: 0;
+    width: 100%;
+}
+
+.site-footer {
+    position: relative; /* Essencial para o posicionamento absoluto do SVG */
+  background: linear-gradient(
+    to bottom,
+    #6607c0 0%,   /* Início: Cor final da Section 5 */
+    #7008d5 90%,  
+    #7b09eb 100%  /* Fim da Section 6 */
+  );
+
+    color: white;
+    text-align: center;
+    padding-top: 150px; /* Espaço para a onda SVG */
+    padding-bottom: 40px;
+    overflow: hidden; /* Garante que nada transborde */
+}
+
+.footer-wave {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 1;
+    pointer-events: none; /* O SVG não interfere com cliques */
+}
+
+.footer-wave svg {
+    display: block; /* Remove espaços extras do SVG */
+}
+
+.footer-content {
+    position: relative; /* Garante que o conteúdo fique acima do SVG */
+    z-index: 2;
+    padding-left: 20px;
+    padding-right: 20px;
+}
+
+.footer-links {
+    margin-bottom: 20px;
+}
+
+.footer-links a {
+    color: white;
+    text-decoration: none;
+    margin: 0 15px;
+    transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+    color: #FF7043;
+}
+
+.footer-social {
+    margin-bottom: 20px;
+}
+
+.footer-social a {
+    color: white;
+    font-size: 24px;
+    margin: 0 10px;
+    transition: color 0.3s ease;
+}
+
+.footer-social a:hover {
+    color: #FFD54F;
+}
+
+.footer-copyright {
+    font-size: 14px;
+    color: #a0a0a0;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+}

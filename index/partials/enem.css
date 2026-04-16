@@ -1,0 +1,108 @@
+html{
+    height: 100%;
+    width: 100%;
+}
+
+/* Título */
+.enem-header {
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+.enem-header h1 {
+  font-size: 45px;
+  color: #fff;
+  font-weight: 700;
+}
+
+.enem-header h1 span {
+  background: linear-gradient(to right, #6200ea, #b700ff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+  color: transparent; /* fallback */
+}
+
+.enem-header p {
+  color: #ddd;
+  font-size: 17px;
+  margin-top: 10px;
+}
+
+/* Cards */
+.enem-cards {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 35px;
+}
+
+.card-enem {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px); /* compatibilidade Safari */
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  width: 280px;
+  border-radius: 25px;
+  padding: 35px 25px;
+  text-align: center;
+  transition: all 0.4s ease;
+  box-shadow: 0 6px 18px rgba(0,0,0,0.15);
+}
+
+.card-enem:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 30px rgba(98,0,234,0.3);
+}
+
+/* Ícones */
+.card-enem i {
+  font-size: 60px;
+  color: #b700ff;
+  margin-bottom: 15px;
+}
+
+/* Títulos e textos */
+.card-enem h2 {
+  color: #fff;
+  font-size: 22px;
+  margin-bottom: 10px;
+}
+
+.card-enem p {
+  color: #ccc;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+/* Botão */
+.btn-enem {
+  background: linear-gradient(90deg, #5c00b3, #b700ff);
+  color: #fff;
+  border: none;
+  padding: 10px 25px;
+  border-radius: 50px;
+  cursor: pointer;
+  font-size: 15px;
+  transition: all 0.3s ease;
+}
+
+.btn-enem:hover {
+  transform: scale(1.1);
+  background: linear-gradient(90deg, #b700ff, #5c00b3);
+}
+
+/* Responsivo */
+@media (max-width: 768px) {
+  .enem-header h1 {
+    font-size: 32px;
+  }
+
+  .card-enem {
+    width: 90%;
+  }
+
+  .enem-cards {
+    gap: 20px;
+  }
+}
